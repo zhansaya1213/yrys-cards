@@ -1,0 +1,5 @@
+AddType text/vcard .vcf
+<FilesMatch "\.vcf$">
+  Header set Content-Disposition "attachment; filename=Bryan-Chavez.vcf"
+</FilesMatch>
+DirectoryIndex index.html
